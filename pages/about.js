@@ -28,7 +28,7 @@ export default function Spill() {
           <h1 className={styles.header}>our mission</h1>
           <p>
             {' '}
-            we use AI's ability to translate to gather more meaningful data on
+            we use the ability of AI to translate while capturing meaning to gather more meaningful data on
             career experiences.
           </p>
           <div className={styles.second}>
